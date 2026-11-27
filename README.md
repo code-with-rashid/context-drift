@@ -121,7 +121,7 @@ Copy-Item -Recurse "$env:TEMP\context-drift\skills\context-drift" "$HOME\.agents
 Gemini CLI can also install straight from the repo:
 `gemini skills install https://github.com/code-with-rashid/context-drift.git --path skills/context-drift`.
 
-GitHub CLI 2.90+ can install into any of these tools: `gh skill install code-with-rashid/context-drift context-drift --agent <tool> --scope user` (`<tool>` is e.g. `github-copilot`, `codex`, `cursor`, `gemini-cli`, `antigravity-cli`, `claude-code`).
+GitHub CLI 2.106+ (security fixes for `gh skill`) can install into any of these tools: `gh skill install code-with-rashid/context-drift context-drift --agent <tool> --scope user` (`<tool>` is e.g. `github-copilot`, `codex`, `cursor`, `gemini-cli`, `antigravity-cli`, `claude-code`).
 
 ## Usage
 
